@@ -21,28 +21,26 @@ pode-se escolher o tipo de máquina que vai ser usado e a imagem Linux
 
 * Em seguida selecionamos o tamanho da memória RAM:
 
-![image](https://user-images.githubusercontent.com/34687381/189560657-21c92c35-3dfb-48b3-a8f1-3cce75915a47.png)
+<img src="https://user-images.githubusercontent.com/34687381/189560657-21c92c35-3dfb-48b3-a8f1-3cce75915a47.png" width="600" height="500">
 
 * O tipo de disco também é importante, selecione(é possível criar o disco):
 
-![image](https://user-images.githubusercontent.com/34687381/189560685-88d145d5-ba42-4c86-9d30-1e1a0c4a0f37.png)
+<img src="https://user-images.githubusercontent.com/34687381/189560685-88d145d5-ba42-4c86-9d30-1e1a0c4a0f37.png" width="600" height="500">
 
-![image](https://user-images.githubusercontent.com/34687381/189562948-1f3d453b-47c5-4dde-bd9b-89599d2544c1.png)
+<img src="https://user-images.githubusercontent.com/34687381/189562948-1f3d453b-47c5-4dde-bd9b-89599d2544c1.png" width="600" height="500">
 
 
 * Escolha tamanho fixo, ou dinamicamente alocado:
 
-![image](https://user-images.githubusercontent.com/34687381/189562998-fb1cb2b9-da6b-4f76-bc28-51dd17074fcb.png)
+<img src="https://user-images.githubusercontent.com/34687381/189562998-fb1cb2b9-da6b-4f76-bc28-51dd17074fcb.png" width="600" height="500">
 
 
 
 
 * Escolha o tamanho do disco:
 
-![image](https://user-images.githubusercontent.com/34687381/189561420-855d95f6-beed-4c2e-9a39-3410017a65c0.png)
+<img src="https://user-images.githubusercontent.com/34687381/189561420-855d95f6-beed-4c2e-9a39-3410017a65c0.png" width="600" height="500">
 
-
- a quantidade de memória para o disco rígido.
 
 ## Configurações:
 * podemos 
@@ -52,8 +50,8 @@ pode-se escolher o tipo de máquina que vai ser usado e a imagem Linux
 * **após "Iniciar"** selecione a ISO baixada préviamente.
 
 
-![image](https://user-images.githubusercontent.com/34687381/189548228-53745716-e361-42e2-a135-dbc1906e4762.png)
-![Captura de tela de 2022-09-11 17-51-43](https://user-images.githubusercontent.com/34687381/189548678-57eeb422-70b2-4962-8b2c-ab2e08995740.png)
+<img src="https://user-images.githubusercontent.com/34687381/189548228-53745716-e361-42e2-a135-dbc1906e4762.png" width="600" height="500">
+<img src="https://user-images.githubusercontent.com/34687381/189548678-57eeb422-70b2-4962-8b2c-ab2e08995740.png" width="600" height="500">
 
 
 * Em seguida o Linux ira iniciar e sera possível escolher a opção de instalação.
@@ -63,8 +61,8 @@ pode-se escolher o tipo de máquina que vai ser usado e a imagem Linux
 
 * agora selecione as preferências podem ser definidas pelo usuário, obrigatoriamente selecione o local, idioma do sistema, senha do usuário root e o disco para montar o Linux, pode ser definido também o idioma do teclado, horário.
 
-![Captura de tela de 2022-09-11 17-57-37](https://user-images.githubusercontent.com/34687381/189548674-b8aa85a1-fa37-47f7-bb20-689090b9eabd.png)
-![Captura de tela de 2022-09-11 17-58-12](https://user-images.githubusercontent.com/34687381/189548671-3574c4ed-3c21-4310-9e31-f128899f91ec.png)
+<img src="https://user-images.githubusercontent.com/34687381/189548674-b8aa85a1-fa37-47f7-bb20-689090b9eabd.png" width="600" height="500">
+<img src="https://user-images.githubusercontent.com/34687381/189548671-3574c4ed-3c21-4310-9e31-f128899f91ec.png" width="600" height="500">
 
 ## E finalmente o seu Linux está instalado
 
